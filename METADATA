@@ -6,11 +6,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/python/typing"
   }
-  url {
-    type: GIT
-    value: "https://github.com/python/typing"
+  identifier {
+    type: "Git"
+    value: "https://github.com/python/typing.git"
+    version: "b5dadf11d324e6302d1ca8cbfbdc8c8112189b14"
+    closest_version: "4.1.1"
   }
-  version: "4.1.1"
   last_upgrade_date { year: 2022 month: 4 day: 13 }
   license_type: NOTICE
 }
